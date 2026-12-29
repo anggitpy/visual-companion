@@ -1,7 +1,7 @@
 {
-  "name": "_remotion_init",
+  "name": "starguitar",
   "version": "1.0.0",
-  "description": "My Remotion video",
+  "description": "Star Guitar audio-reactive Remotion visual",
   "repository": {},
   "license": "UNLICENSED",
   "engines": {
@@ -10,6 +10,10 @@
   "private": true,
   "dependencies": {
     "@remotion/cli": "4.0.552",
+    "@remotion/google-fonts": "4.0.552",
+    "@remotion/media": "4.0.552",
+    "@remotion/media-utils": "4.0.552",
+    "mediabunny": "1.66.8",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.552"
